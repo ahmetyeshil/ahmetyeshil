@@ -1,20 +1,68 @@
-# Ahmet Yesil
+<div align="center">
 
-**AI Automation Engineer (alternance) · Étudiant MSc Intelligence Artificielle & Big Data, Epitech — promotion 2027**
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12&height=220&section=header&text=Ahmet%20Yesil&fontSize=64&fontColor=ffffff&animation=fadeIn&desc=Artificial%20Intelligence%20%C2%B7%20Data%20Engineering&descSize=22&descAlignY=78" width="100%" alt="" />
 
-Je construis des systèmes d'automatisation de workflows intégrant de l'IA, en alternance, et je me spécialise en intelligence artificielle et ingénierie de données à Epitech.
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=24&duration=2800&pause=700&color=7AA2F7&center=true&vCenter=true&width=700&lines=MSc+Artificial+Intelligence+%26+Data+%40+Epitech+Lyon;Building+AI-powered+automation+systems;Machine+Learning+%C2%B7+Deep+Learning+%C2%B7+Data+Engineering" alt="" />
 
-**Travaux en cours :**
-- Agent d'apprentissage par renforcement appliqué à la course autonome
-- Plateforme d'analyse du marché immobilier sur cluster distribué (Spark / Hadoop)
-- Plateforme web d'entraînement en mathématiques et algorithmique : interpréteur Python intégré au navigateur, correction automatique des solutions, répétition espacée
+<br/>
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ahmet-yesil-260501346/) 
+<img src="https://img.shields.io/badge/Lyon,%20France-1A1B27?style=for-the-badge&logo=openstreetmap&logoColor=7AA2F7" alt="Lyon, France" />
+<a href="mailto:ahmetysl57@gmail.com"><img src="https://img.shields.io/badge/ahmetysl57@gmail.com-1A1B27?style=for-the-badge&logo=gmail&logoColor=7AA2F7" alt="Email" /></a>
+<img src="https://komarev.com/ghpvc/?username=ahmetyeshil&style=for-the-badge&color=7AA2F7&label=VISITS" alt="Profile views" />
 
-# 💻 Tech Stack:
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![ONNX](https://img.shields.io/badge/ONNX-005CED.svg?style=for-the-badge&logo=onnx&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=ahmetyeshil&theme=synthwave&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=ahmetyeshil&theme=synthwave&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=ahmetyeshil&theme=synthwave&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+</div>
+
+## ⚡ About
+
+- 🎓 **MSc Artificial Intelligence & Data** — Epitech Lyon, class of 2027
+- 💼 Apprentice **AI Automation Engineer** — building systems that put AI into daily operations
+- 🧠 Trained in **machine learning & deep learning** (computer vision, reinforcement learning) and **large-scale data engineering**
+- 🛠️ Software developer first — State-certified in full-stack development before specialising in AI
+
+## 🚧 Building now
+
+> The lab is sealed while the work is in progress — these go public one by one, polished, starting January.
+
+| Project | What it is | What it proves |
+|---|---|---|
+| 🧮 **Maths & Algo Trainer** | Web platform to practise mathematics and algorithmics, exercise by exercise | The fundamentals |
+| 🏎️ **RL Racing Agent** | A reinforcement-learning agent that teaches itself to drive | Machine learning & RL |
+| 🏠 **Housing Data Platform** | Large-scale real-estate data pipeline on Spark / Hadoop | Data engineering |
+
+## 🧰 Stack
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=py,js,react,nodejs,express,mongodb,git,github,vscode,linux&theme=dark" alt="Python, JavaScript, React, Node.js, Express, MongoDB, Git, GitHub, VS Code, Linux" />
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/NumPy-1A1B27?style=for-the-badge&logo=numpy&logoColor=7AA2F7" alt="NumPy" />
+<img src="https://img.shields.io/badge/Pandas-1A1B27?style=for-the-badge&logo=pandas&logoColor=7AA2F7" alt="Pandas" />
+<img src="https://img.shields.io/badge/ONNX-1A1B27?style=for-the-badge&logo=onnx&logoColor=7AA2F7" alt="ONNX" />
+<img src="https://img.shields.io/badge/Apache%20Spark-1A1B27?style=for-the-badge&logo=apachespark&logoColor=7AA2F7" alt="Apache Spark" />
+<img src="https://img.shields.io/badge/Hadoop-1A1B27?style=for-the-badge&logo=apachehadoop&logoColor=7AA2F7" alt="Hadoop" />
+
+</div>
+
+## 📊 Stats
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=ahmetyeshil&show_icons=true&theme=tokyonight&hide_border=true&bg_color=00000000" height="165" alt="GitHub stats" />
+<img src="https://streak-stats.demolab.com/?user=ahmetyeshil&theme=tokyonight&hide_border=true&background=00000000" height="165" alt="Streak" />
+
+</div>
+
+## 🐍 Activity
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ahmetyeshil/ahmetyeshil/output/github-snake-dark.svg" />
+  <img src="https://raw.githubusercontent.com/ahmetyeshil/ahmetyeshil/output/github-snake.svg" alt="Contribution snake" />
+</picture>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12&height=120&section=footer" width="100%" alt="" />
+
+</div>
