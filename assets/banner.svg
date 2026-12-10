@@ -1,0 +1,48 @@
+<svg viewBox="0 0 1200 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Ahmet Yesil — Artificial Intelligence and Data Engineering">
+  <style>
+    .draw { stroke-dasharray: 900; stroke-dashoffset: 900; animation: draw 2.4s cubic-bezier(.3,.6,.3,1) forwards .5s; }
+    @keyframes draw { to { stroke-dashoffset: 0; } }
+    .pt { opacity: 0; animation: pop .45s ease-out forwards; }
+    .p1 { animation-delay: 1.0s } .p2 { animation-delay: 1.3s } .p3 { animation-delay: 1.6s } .p4 { animation-delay: 1.9s } .p5 { animation-delay: 2.2s } .p6 { animation-delay: 2.5s }
+    @keyframes pop { to { opacity: 1 } }
+    .cur { animation: blink 1.2s steps(1) infinite 2.8s; }
+    @keyframes blink { 50% { opacity: 0 } }
+    text { font-family: 'SF Mono', 'Cascadia Code', Consolas, Menlo, 'DejaVu Sans Mono', monospace; }
+  </style>
+
+  <rect width="1200" height="300" rx="14" fill="#0E1420"/>
+
+  <g stroke="#17202F" stroke-width="1">
+    <line x1="0" y1="75" x2="1200" y2="75"/>
+    <line x1="0" y1="150" x2="1200" y2="150"/>
+    <line x1="0" y1="225" x2="1200" y2="225"/>
+    <line x1="150" y1="0" x2="150" y2="300"/>
+    <line x1="300" y1="0" x2="300" y2="300"/>
+    <line x1="450" y1="0" x2="450" y2="300"/>
+    <line x1="600" y1="0" x2="600" y2="300"/>
+    <line x1="750" y1="0" x2="750" y2="300"/>
+    <line x1="900" y1="0" x2="900" y2="300"/>
+    <line x1="1050" y1="0" x2="1050" y2="300"/>
+  </g>
+
+  <rect x="0" y="0" width="6" height="300" rx="3" fill="#2E62D9"/>
+
+  <text x="72" y="138" font-size="54" letter-spacing="7" fill="#F2F5EF" font-weight="bold">AHMET YESIL</text>
+  <rect class="cur" x="505" y="100" width="17" height="42" fill="#E8A33D"/>
+  <text x="74" y="182" font-size="20" letter-spacing="2" fill="#8CA3C7">Artificial Intelligence &#183; Data Engineering</text>
+  <text x="74" y="222" font-size="14" letter-spacing="1.5" fill="#55678A">MSc &#8212; Epitech Lyon, class of 2027 &#183; based in Lyon, France</text>
+
+  <g>
+    <line x1="700" y1="252" x2="1140" y2="252" stroke="#243249" stroke-width="1.5"/>
+    <line x1="700" y1="252" x2="700" y2="60" stroke="#243249" stroke-width="1.5"/>
+    <path class="draw" d="M 700 240 C 760 236, 790 210, 830 206 S 900 170, 940 150 S 1020 120, 1060 96 S 1120 76, 1140 70"
+          fill="none" stroke="#E8A33D" stroke-width="2.5" stroke-linecap="round"/>
+    <circle class="pt p1" cx="760" cy="228" r="4" fill="#5B8CFF"/>
+    <circle class="pt p2" cx="830" cy="206" r="4" fill="#5B8CFF"/>
+    <circle class="pt p3" cx="905" cy="166" r="4" fill="#5B8CFF"/>
+    <circle class="pt p4" cx="975" cy="135" r="4" fill="#5B8CFF"/>
+    <circle class="pt p5" cx="1055" cy="98" r="4" fill="#5B8CFF"/>
+    <circle class="pt p6" cx="1125" cy="73" r="4" fill="#5B8CFF"/>
+    <text x="700" y="278" font-size="12" letter-spacing="1" fill="#55678A">training reward &#8599; still climbing</text>
+  </g>
+</svg>

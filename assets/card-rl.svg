@@ -1,0 +1,18 @@
+<svg viewBox="0 0 400 230" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="RL Racing Agent — an agent that teaches itself to drive">
+  <style> text { font-family: 'SF Mono', 'Cascadia Code', Consolas, Menlo, 'DejaVu Sans Mono', monospace; } </style>
+  <rect x="1" y="1" width="398" height="228" rx="12" fill="#0E1420" stroke="#1D2A40" stroke-width="2"/>
+
+  <ellipse cx="302" cy="90" rx="70" ry="48" fill="none" stroke="#243249" stroke-width="10"/>
+  <ellipse cx="302" cy="90" rx="70" ry="48" fill="none" stroke="#0E1420" stroke-width="6"/>
+  <path d="M 302 42 A 70 48 0 1 1 240 66" fill="none" stroke="#E8A33D" stroke-width="2.2" stroke-dasharray="5 4"/>
+  <circle cx="240" cy="66" r="5" fill="#5B8CFF"/>
+  <text x="248" y="160" font-size="13" fill="#55678A">episode 4 182</text>
+
+  <text x="28" y="52" font-size="19" fill="#F2F5EF" font-weight="bold">RL Racing</text>
+  <text x="28" y="76" font-size="19" fill="#F2F5EF" font-weight="bold">Agent</text>
+  <text x="28" y="112" font-size="13" fill="#8CA3C7">an agent that teaches</text>
+  <text x="28" y="131" font-size="13" fill="#8CA3C7">itself to drive</text>
+
+  <line x1="28" y1="176" x2="372" y2="176" stroke="#1D2A40" stroke-width="1.5"/>
+  <text x="28" y="203" font-size="12" letter-spacing="1" fill="#55678A">status: building &#8212; public February 2027</text>
+</svg>
