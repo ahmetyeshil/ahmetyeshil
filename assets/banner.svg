@@ -2,9 +2,10 @@
   <style>
     .draw { stroke-dasharray: 900; stroke-dashoffset: 900; animation: draw 2.4s cubic-bezier(.3,.6,.3,1) forwards .5s; }
     @keyframes draw { to { stroke-dashoffset: 0; } }
-    .pt { opacity: 0; animation: pop .45s ease-out forwards; }
-    .p1 { animation-delay: 1.0s } .p2 { animation-delay: 1.3s } .p3 { animation-delay: 1.6s } .p4 { animation-delay: 1.9s } .p5 { animation-delay: 2.2s } .p6 { animation-delay: 2.5s }
+    .pt { opacity: 0; animation: pop .45s ease-out forwards, glow 2.6s ease-in-out 3s infinite alternate; }
+    .p1 { animation-delay: 1.0s, 3.0s } .p2 { animation-delay: 1.3s, 3.4s } .p3 { animation-delay: 1.6s, 3.8s } .p4 { animation-delay: 1.9s, 4.2s } .p5 { animation-delay: 2.2s, 4.6s } .p6 { animation-delay: 2.5s, 5.0s }
     @keyframes pop { to { opacity: 1 } }
+    @keyframes glow { from { opacity: 1 } to { opacity: .45 } }
     .cur { animation: blink 1.2s steps(1) infinite 2.8s; }
     @keyframes blink { 50% { opacity: 0 } }
     text { font-family: 'SF Mono', 'Cascadia Code', Consolas, Menlo, 'DejaVu Sans Mono', monospace; }
@@ -43,6 +44,10 @@
     <circle class="pt p4" cx="975" cy="135" r="4" fill="#5B8CFF"/>
     <circle class="pt p5" cx="1055" cy="98" r="4" fill="#5B8CFF"/>
     <circle class="pt p6" cx="1125" cy="73" r="4" fill="#5B8CFF"/>
+    <circle r="5.5" fill="#E8A33D">
+      <animateMotion dur="7s" begin="3.2s" repeatCount="indefinite"
+        path="M 700 240 C 760 236, 790 210, 830 206 S 900 170, 940 150 S 1020 120, 1060 96 S 1120 76, 1140 70"/>
+    </circle>
     <text x="700" y="278" font-size="12" letter-spacing="1" fill="#55678A">training reward &#8599; still climbing</text>
   </g>
 </svg>
